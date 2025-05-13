@@ -4,6 +4,7 @@ Packages/*
 
 # Wally files (libraries don't commit lockfiles)
 wally.lock
+node_modules
 
 # Test places and build artifacts
 /*.rbxlx
