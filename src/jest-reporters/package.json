@@ -1,6 +1,6 @@
 {
 	"name": "@rbxts-js/jest-reporters",
-	"version": "3.21.0-ts.1",
+	"version": "3.21.0-ts.2",
 	"repository": {
 		"type": "git",
 		"url": "git+https://github.com/rbxts-js/jest-roblox.git"
