@@ -16,7 +16,7 @@
 		"!**/__mocks__"
 	],
 	"dependencies": {
-		"@rbxts-js/chalk-lua": "0.2.2-ts.2",
+		"@rbxts-js/chalk-lua": "0.3.2-ts.1",
 		"@rbxts-js/jest-types": "workspace:^",
 		"@rbxts-js/luau-regexp": "0.3.0-ts.1",
 		"@rbxts-js/pretty-format": "workspace:^",

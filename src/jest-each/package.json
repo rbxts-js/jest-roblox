@@ -16,11 +16,11 @@
 		"!**/__mocks__"
 	],
 	"dependencies": {
-		"@rbxts-js/chalk-lua": "0.2.2-ts.2",
+		"@rbxts-js/chalk-lua": "0.3.2-ts.1",
 		"@rbxts-js/jest-get-type": "workspace:^",
 		"@rbxts-js/jest-types": "workspace:^",
 		"@rbxts-js/jest-util": "workspace:^",
-		"@rbxts-js/luau-polyfill": "1.2.3-ts.1",
+		"@rbxts-js/luau-polyfill": "1.2.5-ts.1",
 		"@rbxts-js/luau-regexp": "0.3.0-ts.1",
 		"@rbxts-js/pretty-format": "workspace:^"
 	}
