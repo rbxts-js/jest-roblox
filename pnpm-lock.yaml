@@ -8,20 +8,7 @@ importers:
 
   .: {}
 
-  src/diff-sequences:
-    dependencies:
-      '@rbxts-js/luau-polyfill':
-        specifier: 1.2.3-ts.1
-        version: 1.2.3-ts.1
-
-  src/emittery:
-    dependencies:
-      '@rbxts-js/luau-polyfill':
-        specifier: 1.2.3-ts.1
-        version: 1.2.3-ts.1
-      '@rbxts-js/roblox-lua-promise':
-        specifier: 3.5.0-ts.2
-        version: 3.5.0-ts.2
+  src/diff-sequences: {}
 
   src/expect:
     dependencies:
@@ -32,7 +19,7 @@ importers:
         specifier: workspace:^
         version: link:../jest-matcher-utils
       '@rbxts-js/jest-message-util':
-        specifier: workspace:*
+        specifier: workspace:^
         version: link:../jest-message-util
       '@rbxts-js/jest-snapshot':
         specifier: workspace:^
@@ -41,22 +28,25 @@ importers:
         specifier: workspace:^
         version: link:../jest-util
       '@rbxts-js/luau-polyfill':
-        specifier: 1.2.3-ts.1
-        version: 1.2.3-ts.1
+        specifier: 1.2.5-ts.1
+        version: 1.2.5-ts.1
       '@rbxts-js/luau-regexp':
-        specifier: 0.2.2-ts.1
-        version: 0.2.2-ts.1
+        specifier: 0.3.0-ts.1
+        version: 0.3.0-ts.1
       '@rbxts-js/roblox-lua-promise':
-        specifier: 3.5.0-ts.2
-        version: 3.5.0-ts.2
+        specifier: 3.5.2-ts.1
+        version: 3.5.2-ts.1
       '@rbxts-js/roblox-shared':
         specifier: workspace:^
         version: link:../roblox-shared
+      '@rbxts-js/symbol-luau':
+        specifier: 1.0.0-ts.1
+        version: 1.0.0-ts.1
 
   src/jest:
     dependencies:
       '@rbxts-js/jest-core':
-        specifier: workspace:*
+        specifier: workspace:^
         version: link:../jest-core
 
   src/jest-benchmark:
@@ -68,14 +58,14 @@ importers:
         specifier: workspace:^
         version: link:../jest-types
       '@rbxts-js/luau-polyfill':
-        specifier: 1.2.3-ts.1
-        version: 1.2.3-ts.1
+        specifier: 1.2.5-ts.1
+        version: 1.2.5-ts.1
 
   src/jest-circus:
     dependencies:
       '@rbxts-js/chalk-lua':
-        specifier: 0.2.2-ts.2
-        version: 0.2.2-ts.2
+        specifier: 0.3.2-ts.1
+        version: 0.3.2-ts.1
       '@rbxts-js/expect':
         specifier: workspace:^
         version: link:../expect
@@ -107,20 +97,23 @@ importers:
         specifier: workspace:^
         version: link:../jest-util
       '@rbxts-js/luau-polyfill':
-        specifier: 1.2.3-ts.1
-        version: 1.2.3-ts.1
+        specifier: 1.2.5-ts.1
+        version: 1.2.5-ts.1
       '@rbxts-js/luau-regexp':
-        specifier: 0.2.2-ts.1
-        version: 0.2.2-ts.1
+        specifier: 0.3.0-ts.1
+        version: 0.3.0-ts.1
       '@rbxts-js/pretty-format':
         specifier: workspace:^
         version: link:../pretty-format
       '@rbxts-js/roblox-lua-promise':
-        specifier: 3.5.0-ts.2
-        version: 3.5.0-ts.2
+        specifier: 3.5.2-ts.1
+        version: 3.5.2-ts.1
       '@rbxts-js/roblox-shared':
         specifier: workspace:^
         version: link:../roblox-shared
+      '@rbxts-js/symbol-luau':
+        specifier: 1.0.0-ts.1
+        version: 1.0.0-ts.1
       '@rbxts-js/throat':
         specifier: workspace:^
         version: link:../throat
@@ -128,8 +121,8 @@ importers:
   src/jest-config:
     dependencies:
       '@rbxts-js/chalk-lua':
-        specifier: 0.2.2-ts.2
-        version: 0.2.2-ts.2
+        specifier: 0.3.2-ts.1
+        version: 0.3.2-ts.1
       '@rbxts-js/jest-environment-luau':
         specifier: workspace:^
         version: link:../jest-environment-luau
@@ -146,14 +139,14 @@ importers:
         specifier: workspace:^
         version: link:../jest-validate
       '@rbxts-js/luau-polyfill':
-        specifier: 1.2.3-ts.1
-        version: 1.2.3-ts.1
+        specifier: 1.2.5-ts.1
+        version: 1.2.5-ts.1
       '@rbxts-js/luau-regexp':
-        specifier: 0.2.2-ts.1
-        version: 0.2.2-ts.1
+        specifier: 0.3.0-ts.1
+        version: 0.3.0-ts.1
       '@rbxts-js/roblox-lua-promise':
-        specifier: 3.5.0-ts.2
-        version: 3.5.0-ts.2
+        specifier: 3.5.2-ts.1
+        version: 3.5.2-ts.1
       '@rbxts-js/roblox-shared':
         specifier: workspace:^
         version: link:../roblox-shared
@@ -161,8 +154,8 @@ importers:
   src/jest-console:
     dependencies:
       '@rbxts-js/chalk-lua':
-        specifier: 0.2.2-ts.2
-        version: 0.2.2-ts.2
+        specifier: 0.3.2-ts.1
+        version: 0.3.2-ts.1
       '@rbxts-js/jest-each':
         specifier: workspace:^
         version: link:../jest-each
@@ -179,8 +172,8 @@ importers:
         specifier: workspace:^
         version: link:../jest-util
       '@rbxts-js/luau-polyfill':
-        specifier: 1.2.3-ts.1
-        version: 1.2.3-ts.1
+        specifier: 1.2.5-ts.1
+        version: 1.2.5-ts.1
       '@rbxts-js/roblox-shared':
         specifier: workspace:^
         version: link:../roblox-shared
@@ -188,11 +181,8 @@ importers:
   src/jest-core:
     dependencies:
       '@rbxts-js/chalk-lua':
-        specifier: 0.2.2-ts.2
-        version: 0.2.2-ts.2
-      '@rbxts-js/emittery':
-        specifier: workspace:^
-        version: link:../emittery
+        specifier: 0.3.2-ts.1
+        version: 0.3.2-ts.1
       '@rbxts-js/jest-config':
         specifier: workspace:^
         version: link:../jest-config
@@ -224,17 +214,17 @@ importers:
         specifier: workspace:^
         version: link:../jest-util
       '@rbxts-js/luau-polyfill':
-        specifier: 1.2.3-ts.1
-        version: 1.2.3-ts.1
+        specifier: 1.2.5-ts.1
+        version: 1.2.5-ts.1
       '@rbxts-js/luau-regexp':
-        specifier: 0.2.2-ts.1
-        version: 0.2.2-ts.1
+        specifier: 0.3.0-ts.1
+        version: 0.3.0-ts.1
       '@rbxts-js/pretty-format':
         specifier: workspace:^
         version: link:../pretty-format
       '@rbxts-js/roblox-lua-promise':
-        specifier: 3.5.0-ts.2
-        version: 3.5.0-ts.2
+        specifier: 3.5.2-ts.1
+        version: 3.5.2-ts.1
       '@rbxts-js/roblox-shared':
         specifier: workspace:^
         version: link:../roblox-shared
@@ -242,8 +232,8 @@ importers:
   src/jest-diff:
     dependencies:
       '@rbxts-js/chalk-lua':
-        specifier: 0.2.2-ts.2
-        version: 0.2.2-ts.2
+        specifier: 0.3.2-ts.1
+        version: 0.3.2-ts.1
       '@rbxts-js/diff-sequences':
         specifier: workspace:^
         version: link:../diff-sequences
@@ -254,17 +244,20 @@ importers:
         specifier: workspace:^
         version: link:../jest-types
       '@rbxts-js/luau-polyfill':
-        specifier: 1.2.3-ts.1
-        version: 1.2.3-ts.1
+        specifier: 1.2.5-ts.1
+        version: 1.2.5-ts.1
       '@rbxts-js/pretty-format':
         specifier: workspace:^
         version: link:../pretty-format
+      '@rbxts-js/symbol-luau':
+        specifier: 1.0.0-ts.1
+        version: 1.0.0-ts.1
 
   src/jest-each:
     dependencies:
       '@rbxts-js/chalk-lua':
-        specifier: 0.2.2-ts.2
-        version: 0.2.2-ts.2
+        specifier: 0.3.2-ts.1
+        version: 0.3.2-ts.1
       '@rbxts-js/jest-get-type':
         specifier: workspace:^
         version: link:../jest-get-type
@@ -275,11 +268,11 @@ importers:
         specifier: workspace:^
         version: link:../jest-util
       '@rbxts-js/luau-polyfill':
-        specifier: 1.2.3-ts.1
-        version: 1.2.3-ts.1
+        specifier: 1.2.5-ts.1
+        version: 1.2.5-ts.1
       '@rbxts-js/luau-regexp':
-        specifier: 0.2.2-ts.1
-        version: 0.2.2-ts.1
+        specifier: 0.3.0-ts.1
+        version: 0.3.0-ts.1
       '@rbxts-js/pretty-format':
         specifier: workspace:^
         version: link:../pretty-format
@@ -298,9 +291,6 @@ importers:
       '@rbxts-js/jest-types':
         specifier: workspace:^
         version: link:../jest-types
-      '@rbxts-js/luau-polyfill':
-        specifier: 1.2.3-ts.1
-        version: 1.2.3-ts.1
 
   src/jest-environment-luau:
     dependencies:
@@ -316,12 +306,9 @@ importers:
       '@rbxts-js/jest-types':
         specifier: workspace:^
         version: link:../jest-types
-      '@rbxts-js/luau-polyfill':
-        specifier: 1.2.3-ts.1
-        version: 1.2.3-ts.1
       '@rbxts-js/roblox-lua-promise':
-        specifier: 3.5.0-ts.2
-        version: 3.5.0-ts.2
+        specifier: 3.5.2-ts.1
+        version: 3.5.2-ts.1
 
   src/jest-fake-timers:
     dependencies:
@@ -332,17 +319,17 @@ importers:
         specifier: workspace:^
         version: link:../jest-mock
       '@rbxts-js/luau-polyfill':
-        specifier: 1.2.3-ts.1
-        version: 1.2.3-ts.1
+        specifier: 1.2.5-ts.1
+        version: 1.2.5-ts.1
 
   src/jest-get-type:
     dependencies:
       '@rbxts-js/luau-polyfill':
-        specifier: 1.2.3-ts.1
-        version: 1.2.3-ts.1
+        specifier: 1.2.5-ts.1
+        version: 1.2.5-ts.1
       '@rbxts-js/luau-regexp':
-        specifier: 0.2.2-ts.1
-        version: 0.2.2-ts.1
+        specifier: 0.3.0-ts.1
+        version: 0.3.0-ts.1
 
   src/jest-globals:
     dependencies:
@@ -356,50 +343,44 @@ importers:
         specifier: workspace:^
         version: link:../jest-types
       '@rbxts-js/luau-polyfill':
-        specifier: 1.2.3-ts.1
-        version: 1.2.3-ts.1
-
-  src/jest-jasmine2:
-    dependencies:
-      '@rbxts-js/luau-polyfill':
-        specifier: 1.2.3-ts.1
-        version: 1.2.3-ts.1
+        specifier: 1.2.5-ts.1
+        version: 1.2.5-ts.1
 
   src/jest-matcher-utils:
     dependencies:
       '@rbxts-js/chalk-lua':
-        specifier: 0.2.2-ts.2
-        version: 0.2.2-ts.2
+        specifier: 0.3.2-ts.1
+        version: 0.3.2-ts.1
       '@rbxts-js/jest-diff':
         specifier: workspace:^
         version: link:../jest-diff
       '@rbxts-js/jest-get-type':
         specifier: workspace:^
         version: link:../jest-get-type
-      '@rbxts-js/luau-polyfill':
-        specifier: 1.2.3-ts.1
-        version: 1.2.3-ts.1
+      '@rbxts-js/jest-types':
+        specifier: workspace:^
+        version: link:../jest-types
       '@rbxts-js/luau-regexp':
-        specifier: 0.2.2-ts.1
-        version: 0.2.2-ts.1
+        specifier: 0.3.0-ts.1
+        version: 0.3.0-ts.1
       '@rbxts-js/pretty-format':
         specifier: workspace:^
         version: link:../pretty-format
+      '@rbxts-js/symbol-luau':
+        specifier: 1.0.0-ts.1
+        version: 1.0.0-ts.1
 
   src/jest-message-util:
     dependencies:
       '@rbxts-js/chalk-lua':
-        specifier: 0.2.2-ts.2
-        version: 0.2.2-ts.2
+        specifier: 0.3.2-ts.1
+        version: 0.3.2-ts.1
       '@rbxts-js/jest-types':
         specifier: workspace:^
         version: link:../jest-types
-      '@rbxts-js/luau-polyfill':
-        specifier: 1.2.3-ts.1
-        version: 1.2.3-ts.1
       '@rbxts-js/luau-regexp':
-        specifier: 0.2.2-ts.1
-        version: 0.2.2-ts.1
+        specifier: 0.3.0-ts.1
+        version: 0.3.0-ts.1
       '@rbxts-js/pretty-format':
         specifier: workspace:^
         version: link:../pretty-format
@@ -419,14 +400,13 @@ importers:
         specifier: workspace:^
         version: link:../jest-types
       '@rbxts-js/luau-polyfill':
-        specifier: 1.2.3-ts.1
-        version: 1.2.3-ts.1
+        specifier: 1.2.5-ts.1
+        version: 1.2.5-ts.1
+      '@rbxts-js/symbol-luau':
+        specifier: 1.0.0-ts.1
+        version: 1.0.0-ts.1
 
-  src/jest-mock-genv:
-    dependencies:
-      '@rbxts-js/luau-polyfill':
-        specifier: 1.2.3-ts.1
-        version: 1.2.3-ts.1
+  src/jest-mock-genv: {}
 
   src/jest-mock-rbx:
     dependencies:
@@ -434,14 +414,14 @@ importers:
         specifier: workspace:^
         version: link:../jest-types
       '@rbxts-js/luau-polyfill':
-        specifier: 1.2.3-ts.1
-        version: 1.2.3-ts.1
+        specifier: 1.2.5-ts.1
+        version: 1.2.5-ts.1
 
   src/jest-reporters:
     dependencies:
       '@rbxts-js/chalk-lua':
-        specifier: 0.2.2-ts.2
-        version: 0.2.2-ts.2
+        specifier: 0.3.2-ts.1
+        version: 0.3.2-ts.1
       '@rbxts-js/jest-console':
         specifier: workspace:^
         version: link:../jest-console
@@ -461,11 +441,11 @@ importers:
         specifier: workspace:^
         version: link:../jest-util
       '@rbxts-js/luau-polyfill':
-        specifier: 1.2.3-ts.1
-        version: 1.2.3-ts.1
+        specifier: 1.2.5-ts.1
+        version: 1.2.5-ts.1
       '@rbxts-js/luau-regexp':
-        specifier: 0.2.2-ts.1
-        version: 0.2.2-ts.1
+        specifier: 0.3.0-ts.1
+        version: 0.3.0-ts.1
       '@rbxts-js/path':
         specifier: workspace:^
         version: link:../path
@@ -479,11 +459,8 @@ importers:
   src/jest-runner:
     dependencies:
       '@rbxts-js/chalk-lua':
-        specifier: 0.2.2-ts.2
-        version: 0.2.2-ts.2
-      '@rbxts-js/emittery':
-        specifier: workspace:^
-        version: link:../emittery
+        specifier: 0.3.2-ts.1
+        version: 0.3.2-ts.1
       '@rbxts-js/jest-circus':
         specifier: workspace:^
         version: link:../jest-circus
@@ -508,12 +485,9 @@ importers:
       '@rbxts-js/jest-util':
         specifier: workspace:^
         version: link:../jest-util
-      '@rbxts-js/luau-polyfill':
-        specifier: 1.2.3-ts.1
-        version: 1.2.3-ts.1
       '@rbxts-js/roblox-lua-promise':
-        specifier: 3.5.0-ts.2
-        version: 3.5.0-ts.2
+        specifier: 3.5.2-ts.1
+        version: 3.5.2-ts.1
       '@rbxts-js/roblox-shared':
         specifier: workspace:^
         version: link:../roblox-shared
@@ -542,17 +516,20 @@ importers:
         specifier: workspace:^
         version: link:../jest-types
       '@rbxts-js/luau-polyfill':
-        specifier: 1.2.3-ts.1
-        version: 1.2.3-ts.1
+        specifier: 1.2.5-ts.1
+        version: 1.2.5-ts.1
       '@rbxts-js/roblox-lua-promise':
-        specifier: 3.5.0-ts.2
-        version: 3.5.0-ts.2
+        specifier: 3.5.2-ts.1
+        version: 3.5.2-ts.1
+      '@rbxts-js/symbol-luau':
+        specifier: 1.0.0-ts.1
+        version: 1.0.0-ts.1
 
   src/jest-snapshot:
     dependencies:
       '@rbxts-js/chalk-lua':
-        specifier: 0.2.2-ts.2
-        version: 0.2.2-ts.2
+        specifier: 0.3.2-ts.1
+        version: 0.3.2-ts.1
       '@rbxts-js/jest-diff':
         specifier: workspace:^
         version: link:../jest-diff
@@ -566,101 +543,93 @@ importers:
         specifier: workspace:^
         version: link:../jest-types
       '@rbxts-js/luau-polyfill':
-        specifier: 1.2.3-ts.1
-        version: 1.2.3-ts.1
+        specifier: 1.2.5-ts.1
+        version: 1.2.5-ts.1
       '@rbxts-js/pretty-format':
         specifier: workspace:^
         version: link:../pretty-format
       '@rbxts-js/roblox-lua-promise':
-        specifier: 3.5.0-ts.2
-        version: 3.5.0-ts.2
+        specifier: 3.5.2-ts.1
+        version: 3.5.2-ts.1
       '@rbxts-js/roblox-shared':
         specifier: workspace:^
         version: link:../roblox-shared
 
-  src/jest-snapshot-serializer-raw:
-    dependencies:
-      '@rbxts-js/luau-polyfill':
-        specifier: 1.2.3-ts.1
-        version: 1.2.3-ts.1
+  src/jest-snapshot-serializer-raw: {}
 
   src/jest-test-result:
     dependencies:
       '@rbxts-js/jest-types':
         specifier: workspace:^
         version: link:../jest-types
-      '@rbxts-js/luau-polyfill':
-        specifier: 1.2.3-ts.1
-        version: 1.2.3-ts.1
 
   src/jest-types:
     dependencies:
-      '@rbxts-js/luau-polyfill':
-        specifier: 1.2.3-ts.1
-        version: 1.2.3-ts.1
       '@rbxts-js/luau-regexp':
-        specifier: 0.2.2-ts.1
-        version: 0.2.2-ts.1
+        specifier: 0.3.0-ts.1
+        version: 0.3.0-ts.1
 
   src/jest-util:
     dependencies:
       '@rbxts-js/chalk-lua':
-        specifier: 0.2.2-ts.2
-        version: 0.2.2-ts.2
+        specifier: 0.3.2-ts.1
+        version: 0.3.2-ts.1
       '@rbxts-js/jest-types':
         specifier: workspace:^
         version: link:../jest-types
       '@rbxts-js/luau-polyfill':
-        specifier: 1.2.3-ts.1
-        version: 1.2.3-ts.1
+        specifier: 1.2.5-ts.1
+        version: 1.2.5-ts.1
       '@rbxts-js/luau-regexp':
-        specifier: 0.2.2-ts.1
-        version: 0.2.2-ts.1
+        specifier: 0.3.0-ts.1
+        version: 0.3.0-ts.1
       '@rbxts-js/picomatch-lua':
-        specifier: 0.4.0-ts.1
-        version: 0.4.0-ts.1
+        specifier: 0.4.3-ts.1
+        version: 0.4.3-ts.1
       '@rbxts-js/roblox-lua-promise':
-        specifier: 3.5.0-ts.2
-        version: 3.5.0-ts.2
+        specifier: 3.5.2-ts.1
+        version: 3.5.2-ts.1
       '@rbxts-js/roblox-shared':
         specifier: workspace:^
         version: link:../roblox-shared
+      '@rbxts-js/symbol-luau':
+        specifier: 1.0.0-ts.1
+        version: 1.0.0-ts.1
 
   src/jest-validate:
     dependencies:
       '@rbxts-js/chalk-lua':
-        specifier: 0.2.2-ts.2
-        version: 0.2.2-ts.2
-      '@rbxts-js/luau-polyfill':
-        specifier: 1.2.3-ts.1
-        version: 1.2.3-ts.1
+        specifier: 0.3.2-ts.1
+        version: 0.3.2-ts.1
+      '@rbxts-js/jest-types':
+        specifier: workspace:^
+        version: link:../jest-types
 
-  src/path:
-    dependencies:
-      '@rbxts-js/luau-polyfill':
-        specifier: 1.2.3-ts.1
-        version: 1.2.3-ts.1
+  src/path: {}
 
   src/pretty-format:
     dependencies:
       '@rbxts-js/chalk-lua':
-        specifier: 0.2.2-ts.2
-        version: 0.2.2-ts.2
+        specifier: 0.3.2-ts.1
+        version: 0.3.2-ts.1
       '@rbxts-js/jest-get-type':
         specifier: workspace:^
         version: link:../jest-get-type
       '@rbxts-js/luau-polyfill':
-        specifier: 1.2.3-ts.1
-        version: 1.2.3-ts.1
+        specifier: 1.2.5-ts.1
+        version: 1.2.5-ts.1
       '@rbxts-js/luau-regexp':
-        specifier: 0.2.2-ts.1
-        version: 0.2.2-ts.1
+        specifier: 0.3.0-ts.1
+        version: 0.3.0-ts.1
       '@rbxts-js/react-is':
         specifier: 17.3.7-ts.1
         version: 17.3.7-ts.1
       '@rbxts-js/roblox-shared':
         specifier: workspace:^
         version: link:../roblox-shared
+      '@rbxts-js/symbol-luau':
+        specifier: 1.0.0-ts.1
+        version: 1.0.0-ts.1
 
   src/roblox-shared:
     dependencies:
@@ -671,14 +640,14 @@ importers:
         specifier: workspace:^
         version: link:../jest-mock
       '@rbxts-js/luau-polyfill':
-        specifier: 1.2.3-ts.1
-        version: 1.2.3-ts.1
+        specifier: 1.2.5-ts.1
+        version: 1.2.5-ts.1
 
   src/test-utils:
     dependencies:
       '@rbxts-js/chalk-lua':
-        specifier: 0.2.2-ts.2
-        version: 0.2.2-ts.2
+        specifier: 0.3.2-ts.1
+        version: 0.3.2-ts.1
       '@rbxts-js/jest-environment-luau':
         specifier: workspace:^
         version: link:../jest-environment-luau
@@ -686,55 +655,79 @@ importers:
         specifier: workspace:^
         version: link:../jest-types
       '@rbxts-js/luau-polyfill':
-        specifier: 1.2.3-ts.1
-        version: 1.2.3-ts.1
+        specifier: 1.2.5-ts.1
+        version: 1.2.5-ts.1
       '@rbxts-js/pretty-format':
         specifier: workspace:^
         version: link:../pretty-format
 
   src/throat:
     dependencies:
-      '@rbxts-js/luau-polyfill':
-        specifier: 1.2.3-ts.1
-        version: 1.2.3-ts.1
+      '@rbxts-js/jest-types':
+        specifier: workspace:^
+        version: link:../jest-types
       '@rbxts-js/roblox-lua-promise':
-        specifier: 3.5.0-ts.2
-        version: 3.5.0-ts.2
+        specifier: 3.5.2-ts.1
+        version: 3.5.2-ts.1
 
 packages:
 
   '@rbxts-js/boolean@1.2.3-ts.1':
     resolution: {integrity: sha512-IlYFG9uatXQKXOLR1mdptVeEcxudwBCierO+Vu6VZRRaI+/+JDxUClm+QFZyce/kitwnDTmtNvhqVAUtFvCU0Q==}
 
-  '@rbxts-js/chalk-lua@0.2.2-ts.2':
-    resolution: {integrity: sha512-UCMkX/ufijrQyEt20SJ/Qxe4vLMEwimVYty2l3kkly0InTC0SRFPRUIarZWwyff8z6LoHB479UUX6wfACm/CXA==}
+  '@rbxts-js/boolean@1.2.5-ts.1':
+    resolution: {integrity: sha512-KLuswG1tDtZ3eH/hbHA/g1wv7/4xlYEOJSGv6/19kDuzHV0Yld8F2VTm3pZCFNunLnOU9D0jfAsOx3RgrhE9cg==}
+
+  '@rbxts-js/chalk-lua@0.3.2-ts.1':
+    resolution: {integrity: sha512-kiq8H2Zn4upbUad7coSgYZQtHyjWpflkhPKHSQzn8D3L+jY77Fe7z65WOJov+7qqU677th581JpGXPpqrANKgQ==}
 
   '@rbxts-js/collections@1.2.3-ts.1':
     resolution: {integrity: sha512-RYT73QyEdsV+DCQMtyzT2bZ1P12j2b+JSHVdb1x6xrDq/KdVEkk/QAzW+o22vPrLXbHa6/jA5bmVlgVcOOrIjA==}
 
+  '@rbxts-js/collections@1.2.5-ts.1':
+    resolution: {integrity: sha512-F07O4PYw/3ghTNhmmCB8W0e1tQqe2hGZRqOmx72QkDi3DnFEJoCDvtJn1wcZZPwEtokKKImR1jMBmJlNAO0jAw==}
+
   '@rbxts-js/console@1.2.3-ts.1':
     resolution: {integrity: sha512-qacyJE7bYf4n9448F7mn9e8Y5qljZb7QkSmsmnbQT2HA9Mecvg3gqc9RwCIdVkBV6o1AGVAHbatNQ3a39zPjaw==}
+
+  '@rbxts-js/console@1.2.5-ts.1':
+    resolution: {integrity: sha512-kB+/axuwMxtEApq8v36Mh7qbrvkrf1/NaP86w/NB9v0tEBgaGddUfqg6TblRoQQiHyU1ZsMenmxcdpnNVdsJYQ==}
 
   '@rbxts-js/es7-types@1.2.3-ts.1':
     resolution: {integrity: sha512-Z7NitBQp6tyzsr5eKlSX54rmopKXpzGu33lYikjF37llrnGFBpnRcZgCJwHKYciloRmjUtnR/UohUNwbWyG9Zg==}
 
+  '@rbxts-js/es7-types@1.2.5-ts.1':
+    resolution: {integrity: sha512-hWSV2T1S+k3rZiM2yigYDYK2eLkvB0LSDptGCh3EehZk+PjohpiJu8hq0vXfLguexEgoJKPBclLhMH2ef9m4UA==}
+
   '@rbxts-js/instance-of@1.2.3-ts.1':
     resolution: {integrity: sha512-3fKvDPvxHuEZALNBP2XdbXfzjEfbgsXAheCm1Jf5kC2r+HgszW+yqg4zY6TjW0pcsJM2JjH+fM52oomSNu3LLQ==}
+
+  '@rbxts-js/instance-of@1.2.5-ts.1':
+    resolution: {integrity: sha512-keLHdBlPpA8L59KcCGZsSqT4NUiuum/3Yz9PUoSOXOVbtTALzraaCXIJa0aOu3qTxTaPoCEEShycu/j0EfP7+g==}
 
   '@rbxts-js/luau-polyfill@1.2.3-ts.1':
     resolution: {integrity: sha512-2asgvWrOhf311rNgEM/fxMO3+xOVI63Cz1K1PobyZVtDdd87ZJ6RGiZSFl1EAeU77SZc8280toJDVs9YSwxWnA==}
 
-  '@rbxts-js/luau-regexp@0.2.2-ts.1':
-    resolution: {integrity: sha512-tsgz3LS0l5GE2vOb+A+bJj2mIwAQTKr43d2Ua7k142R4WKwG9WocOLHzwLKosqwoqLjKcmrya2TFGSFzmDZz5A==}
+  '@rbxts-js/luau-polyfill@1.2.5-ts.1':
+    resolution: {integrity: sha512-AM+ohL/onhDVqFgtaT4QkXnCkaqczS/o2S6scuvBg3mokZqbWUehItwWPoC438yErTG9NYIocXGQjPI7FHU2Vw==}
+
+  '@rbxts-js/luau-regexp@0.3.0-ts.1':
+    resolution: {integrity: sha512-YuFDH5v16G49T/8QiMF34r4XoKc8HONzz1rNxVL6KSaD42i7IXDCzBNkqvDybS2O0jzJSvYy2rMVLf0R+J3xsA==}
 
   '@rbxts-js/math@1.2.3-ts.1':
     resolution: {integrity: sha512-mF7IMJJyxYE02cRNWJ1wsq4pPaAEXKX+CbGlmI0G3QBgWVHj+Oi02IR6pssyUyE6Y2BKvgvP3dcJuTO51OX25A==}
 
+  '@rbxts-js/math@1.2.5-ts.1':
+    resolution: {integrity: sha512-FLcl2mGcw4m9gvDLd41nfc1A7cDHVdfS3CeYHFxmsYuLSd0mm/umNjyI82PrPlI0FwWhnsGVQ1AUVlL7g/rgXA==}
+
   '@rbxts-js/number@1.2.3-ts.1':
     resolution: {integrity: sha512-tPdt2s7fEBSxImVFBUvuSMtBKIvaZUCtlOjBl58Y0+GKB15VPXFIRW/5biVruXPnv9d4sDE3mh986ZxxN4UQ5w==}
 
-  '@rbxts-js/picomatch-lua@0.4.0-ts.1':
-    resolution: {integrity: sha512-QqALRJ5FPxQTiJgkpElHtxnQOKgtAXlTLxM4vSt3m6Zw7mGQaHyOUSXfLX+A2TZ6jTPFQVmxH+Gax2cRjBZgAw==}
+  '@rbxts-js/number@1.2.5-ts.1':
+    resolution: {integrity: sha512-7n2m0EzPaP6lgmRjK/RL5MHklO5QZKSkgRZTfXmQzQgHJJjtXw7R6Iu3YVD8PJUJm36gf08eiyVCjWqhv8vt5A==}
+
+  '@rbxts-js/picomatch-lua@0.4.3-ts.1':
+    resolution: {integrity: sha512-ti/3eQqiiy9NyWAO0g5DFFxF/5tLqCR/TILtCuLNiZzG6hAfbsIkop1m1H68EmMwkh0Wf4YdvDNJV8D7mLD04g==}
 
   '@rbxts-js/react-globals@17.3.7-ts.1':
     resolution: {integrity: sha512-vwMHsc3Oy2MDAw2M212nQJ8A7nEG5O/lyXDyMGzYJp4832awhrf34YCkU4dxBE4sdMDcoWykhmuPjmzwrcS9Eg==}
@@ -742,8 +735,8 @@ packages:
   '@rbxts-js/react-is@17.3.7-ts.1':
     resolution: {integrity: sha512-jTGn3lJWCrFhQ2kMogQXb430+JMSZhsD0VgM1HDYDGwmQpNQhnal5/ERa4Fa0B40HrZFvUbDvZsDX2tB6mqO+w==}
 
-  '@rbxts-js/roblox-lua-promise@3.5.0-ts.2':
-    resolution: {integrity: sha512-H8fxKVJkRnM60yTZ/riO4X43GZD/MViFm+ftCzzAALkAhE4vSaBDNv9E7IUjZZoWi21bG6vZ8mGIiYfavaljvw==}
+  '@rbxts-js/roblox-lua-promise@3.5.2-ts.1':
+    resolution: {integrity: sha512-SKLppFyOgagRcMKtIkl0YAa0VzBx6mUiqMLVKQT5PAdGgYo8loA79OAGsVjgSxFRTuHeSZw2pq3AXuul6OPnfQ==}
 
   '@rbxts-js/safe-flags@17.3.7-ts.1':
     resolution: {integrity: sha512-aQ/5aQ/wQO5npifAbTEpR3jQRMeyGsVc91AQEyhBW461lPv6ZEg+Ad2HJFSzg4eeK2mb8Z9WyIMBrb01Jt+GnQ==}
@@ -754,11 +747,17 @@ packages:
   '@rbxts-js/string@1.2.3-ts.1':
     resolution: {integrity: sha512-Je/WKgZbXF/sAHEsQPuns5n4rWzux327zjr0KRf9Gy62ieUzl2FRZZHjVYce3xdMtHif2JstIf/J3p513TUtRg==}
 
+  '@rbxts-js/string@1.2.5-ts.1':
+    resolution: {integrity: sha512-d+Wv2vFHuh5Icm/Ls/Ku+LXdzpjQ2MpQIHfQD9C7EG3HJRHDg7zQ3Bw7JnqjsLg/cqKVwCcxIZpLqEErC1YD0Q==}
+
   '@rbxts-js/symbol-luau@1.0.0-ts.1':
     resolution: {integrity: sha512-TQS/ImDCK5KPGvbmyScH5EZS0ELSCDvZEFR3W+ItPlsLl+bDRSI/0uaKtJ7rbwXgdGwBDKM1QXFPjqe+KOphIA==}
 
   '@rbxts-js/timers@1.2.3-ts.1':
     resolution: {integrity: sha512-HKP4ymFX3QLWbR/2Gy4LXwvkhjC9OzbwZ5bNunxu+M8Ocbi1cjRduiZK/y5ogLr9cNIfSoxs6e1DQ3soc8/hwA==}
+
+  '@rbxts-js/timers@1.2.5-ts.1':
+    resolution: {integrity: sha512-WGC2ymZuQ4Sns456iSgIjzZLTBOjS0USBO/gOP0dlpRf1JgvAR7XbP6R6TFXmKEz1In52uG7VtHaCNJuCrWrHw==}
 
 snapshots:
 
@@ -766,20 +765,37 @@ snapshots:
     dependencies:
       '@rbxts-js/collections': 1.2.3-ts.1
 
-  '@rbxts-js/chalk-lua@0.2.2-ts.2': {}
+  '@rbxts-js/boolean@1.2.5-ts.1':
+    dependencies:
+      '@rbxts-js/number': 1.2.5-ts.1
+
+  '@rbxts-js/chalk-lua@0.3.2-ts.1': {}
 
   '@rbxts-js/collections@1.2.3-ts.1':
     dependencies:
       '@rbxts-js/es7-types': 1.2.3-ts.1
       '@rbxts-js/instance-of': 1.2.3-ts.1
 
+  '@rbxts-js/collections@1.2.5-ts.1':
+    dependencies:
+      '@rbxts-js/es7-types': 1.2.5-ts.1
+      '@rbxts-js/instance-of': 1.2.5-ts.1
+
   '@rbxts-js/console@1.2.3-ts.1':
     dependencies:
       '@rbxts-js/collections': 1.2.3-ts.1
 
+  '@rbxts-js/console@1.2.5-ts.1':
+    dependencies:
+      '@rbxts-js/collections': 1.2.5-ts.1
+
   '@rbxts-js/es7-types@1.2.3-ts.1': {}
 
+  '@rbxts-js/es7-types@1.2.5-ts.1': {}
+
   '@rbxts-js/instance-of@1.2.3-ts.1': {}
+
+  '@rbxts-js/instance-of@1.2.5-ts.1': {}
 
   '@rbxts-js/luau-polyfill@1.2.3-ts.1':
     dependencies:
@@ -794,17 +810,34 @@ snapshots:
       '@rbxts-js/symbol-luau': 1.0.0-ts.1
       '@rbxts-js/timers': 1.2.3-ts.1
 
-  '@rbxts-js/luau-regexp@0.2.2-ts.1': {}
+  '@rbxts-js/luau-polyfill@1.2.5-ts.1':
+    dependencies:
+      '@rbxts-js/boolean': 1.2.5-ts.1
+      '@rbxts-js/collections': 1.2.5-ts.1
+      '@rbxts-js/console': 1.2.5-ts.1
+      '@rbxts-js/es7-types': 1.2.5-ts.1
+      '@rbxts-js/instance-of': 1.2.5-ts.1
+      '@rbxts-js/math': 1.2.5-ts.1
+      '@rbxts-js/number': 1.2.5-ts.1
+      '@rbxts-js/string': 1.2.5-ts.1
+      '@rbxts-js/symbol-luau': 1.0.0-ts.1
+      '@rbxts-js/timers': 1.2.5-ts.1
+
+  '@rbxts-js/luau-regexp@0.3.0-ts.1': {}
 
   '@rbxts-js/math@1.2.3-ts.1': {}
 
+  '@rbxts-js/math@1.2.5-ts.1': {}
+
   '@rbxts-js/number@1.2.3-ts.1': {}
 
-  '@rbxts-js/picomatch-lua@0.4.0-ts.1':
+  '@rbxts-js/number@1.2.5-ts.1': {}
+
+  '@rbxts-js/picomatch-lua@0.4.3-ts.1':
     dependencies:
-      '@rbxts-js/luau-polyfill': 1.2.3-ts.1
-      '@rbxts-js/luau-regexp': 0.2.2-ts.1
-      '@rbxts-js/roblox-lua-promise': 3.5.0-ts.2
+      '@rbxts-js/luau-polyfill': 1.2.5-ts.1
+      '@rbxts-js/luau-regexp': 0.3.0-ts.1
+      '@rbxts-js/roblox-lua-promise': 3.5.2-ts.1
 
   '@rbxts-js/react-globals@17.3.7-ts.1':
     dependencies:
@@ -816,7 +849,7 @@ snapshots:
       '@rbxts-js/safe-flags': 17.3.7-ts.1
       '@rbxts-js/shared': 17.3.7-ts.1
 
-  '@rbxts-js/roblox-lua-promise@3.5.0-ts.2': {}
+  '@rbxts-js/roblox-lua-promise@3.5.2-ts.1': {}
 
   '@rbxts-js/safe-flags@17.3.7-ts.1': {}
 
@@ -831,8 +864,17 @@ snapshots:
       '@rbxts-js/es7-types': 1.2.3-ts.1
       '@rbxts-js/number': 1.2.3-ts.1
 
+  '@rbxts-js/string@1.2.5-ts.1':
+    dependencies:
+      '@rbxts-js/es7-types': 1.2.5-ts.1
+      '@rbxts-js/number': 1.2.5-ts.1
+
   '@rbxts-js/symbol-luau@1.0.0-ts.1': {}
 
   '@rbxts-js/timers@1.2.3-ts.1':
     dependencies:
       '@rbxts-js/collections': 1.2.3-ts.1
+
+  '@rbxts-js/timers@1.2.5-ts.1':
+    dependencies:
+      '@rbxts-js/collections': 1.2.5-ts.1
