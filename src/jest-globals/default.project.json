@@ -1,5 +1,5 @@
 {
-    "name": "jest-globals",
+    "name": "JestGlobals",
     "tree": {
         "$path": "src"
     }

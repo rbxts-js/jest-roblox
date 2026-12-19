@@ -1,5 +1,5 @@
 {
-    "name": "jest-runtime",
+    "name": "JestRuntime",
     "tree": {
         "$path": "src"
     }

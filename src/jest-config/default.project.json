@@ -1,5 +1,5 @@
 {
-    "name": "jest-config",
+    "name": "JestConfig",
     "tree": {
         "$path": "src"
     }

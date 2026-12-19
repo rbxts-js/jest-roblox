@@ -1,5 +1,5 @@
 {
-    "name": "jest-fake-timers",
+    "name": "JestFakeTimers",
     "tree": {
         "$path": "src"
     }

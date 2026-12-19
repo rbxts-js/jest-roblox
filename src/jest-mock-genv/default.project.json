@@ -1,5 +1,5 @@
 {
-    "name": "jest-mock-genv",
+    "name": "JestMockGenv",
     "tree": {
         "$path": "src"
     }

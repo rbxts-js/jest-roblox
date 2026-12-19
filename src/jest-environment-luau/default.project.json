@@ -1,5 +1,5 @@
 {
-    "name": "jest-environment-luau",
+    "name": "JestEnvironmentLuau",
     "tree": {
         "$path": "src"
     }
