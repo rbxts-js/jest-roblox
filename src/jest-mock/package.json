@@ -18,6 +18,7 @@
 		"@rbxts-js/jest-mock-genv": "workspace:^",
 		"@rbxts-js/jest-mock-rbx": "workspace:^",
 		"@rbxts-js/jest-types": "workspace:^",
-		"@rbxts-js/luau-polyfill": "1.2.3-ts.1"
+		"@rbxts-js/luau-polyfill": "1.2.3-ts.1",
+		"@rbxts-js/symbol-luau": "1.0.0-ts.1"
 	}
 }

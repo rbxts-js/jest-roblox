@@ -22,8 +22,8 @@
 		"@rbxts-js/jest-util": "workspace:^",
 		"@rbxts-js/jest-validate": "workspace:^",
 		"@rbxts-js/luau-polyfill": "1.2.3-ts.1",
-		"@rbxts-js/luau-regexp": "0.2.2-ts.1",
-		"@rbxts-js/roblox-lua-promise": "3.5.0-ts.2",
+		"@rbxts-js/luau-regexp": "0.3.0-ts.1",
+		"@rbxts-js/roblox-lua-promise": "3.5.2-ts.1",
 		"@rbxts-js/roblox-shared": "workspace:^"
 	}
 }

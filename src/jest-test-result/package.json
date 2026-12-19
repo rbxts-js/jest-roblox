@@ -15,7 +15,6 @@
 		"!**/__tests__"
 	],
 	"dependencies": {
-		"@rbxts-js/jest-types": "workspace:^",
-		"@rbxts-js/luau-polyfill": "1.2.3-ts.1"
+		"@rbxts-js/jest-types": "workspace:^"
 	}
 }

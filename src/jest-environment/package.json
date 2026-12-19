@@ -18,7 +18,6 @@
 		"@rbxts-js/jest-fake-timers": "workspace:^",
 		"@rbxts-js/jest-mock": "workspace:^",
 		"@rbxts-js/jest-mock-genv": "workspace:^",
-		"@rbxts-js/jest-types": "workspace:^",
-		"@rbxts-js/luau-polyfill": "1.2.3-ts.1"
+		"@rbxts-js/jest-types": "workspace:^"
 	}
 }

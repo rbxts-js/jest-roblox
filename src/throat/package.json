@@ -15,7 +15,7 @@
 		"!**/__tests__"
 	],
 	"dependencies": {
-		"@rbxts-js/luau-polyfill": "1.2.3-ts.1",
-		"@rbxts-js/roblox-lua-promise": "3.5.0-ts.2"
+		"@rbxts-js/jest-types": "workspace:^",
+		"@rbxts-js/roblox-lua-promise": "3.5.2-ts.1"
 	}
 }

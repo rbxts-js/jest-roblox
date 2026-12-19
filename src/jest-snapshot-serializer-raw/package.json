@@ -14,7 +14,5 @@
 		"!.robloxrc",
 		"!**/__tests__"
 	],
-	"dependencies": {
-		"@rbxts-js/luau-polyfill": "1.2.3-ts.1"
-	}
+	"dependencies": {}
 }
