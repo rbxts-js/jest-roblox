@@ -18,7 +18,7 @@
 	"dependencies": {
 		"@rbxts-js/jest-get-type": "workspace:^",
 		"@rbxts-js/jest-matcher-utils": "workspace:^",
-		"@rbxts-js/jest-message-util": "workspace:*",
+		"@rbxts-js/jest-message-util": "workspace:^",
 		"@rbxts-js/jest-snapshot": "workspace:^",
 		"@rbxts-js/jest-util": "workspace:^",
 		"@rbxts-js/luau-polyfill": "1.2.3-ts.1",

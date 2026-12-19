@@ -16,6 +16,6 @@
 		"!**/__mocks__"
 	],
 	"dependencies": {
-		"@rbxts-js/jest-core": "workspace:*"
+		"@rbxts-js/jest-core": "workspace:^"
 	}
 }
