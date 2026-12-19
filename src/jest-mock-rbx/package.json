@@ -12,7 +12,8 @@
 		"src",
 		"default.project.json",
 		"!.robloxrc",
-		"!**/__tests__"
+		"!**/__tests__",
+		"!**/__mocks__"
 	],
 	"dependencies": {
 		"@rbxts-js/jest-types": "workspace:^",

@@ -12,7 +12,8 @@
 		"src",
 		"default.project.json",
 		"!.robloxrc",
-		"!**/__tests__"
+		"!**/__tests__",
+		"!**/__mocks__"
 	],
 	"dependencies": {
 		"@rbxts-js/luau-regexp": "0.3.0-ts.1"
