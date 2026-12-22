@@ -1,6 +1,6 @@
 {
 	"name": "@rbxts-js/jest-globals",
-	"version": "3.21.0-ts.2",
+	"version": "3.21.0-ts.3",
 	"repository": {
 		"type": "git",
 		"url": "git+https://github.com/rbxts-js/jest-roblox.git"
@@ -19,6 +19,6 @@
 		"@rbxts-js/expect": "workspace:^",
 		"@rbxts-js/jest-environment": "workspace:^",
 		"@rbxts-js/jest-types": "workspace:^",
-		"@rbxts-js/luau-polyfill": "1.2.5-ts.1"
+		"@rbxts-js/luau-polyfill": "1.2.5-ts.2"
 	}
 }

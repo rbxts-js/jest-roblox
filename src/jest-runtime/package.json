@@ -1,6 +1,6 @@
 {
 	"name": "@rbxts-js/jest-runtime",
-	"version": "3.21.0-ts.2",
+	"version": "3.21.0-ts.3",
 	"repository": {
 		"type": "git",
 		"url": "git+https://github.com/rbxts-js/jest-roblox.git"
@@ -22,8 +22,8 @@
 		"@rbxts-js/jest-mock-genv": "workspace:^",
 		"@rbxts-js/jest-snapshot": "workspace:^",
 		"@rbxts-js/jest-types": "workspace:^",
-		"@rbxts-js/luau-polyfill": "1.2.5-ts.1",
+		"@rbxts-js/luau-polyfill": "1.2.5-ts.2",
 		"@rbxts-js/roblox-lua-promise": "3.5.2-ts.1",
-		"@rbxts-js/symbol-luau": "1.0.0-ts.1"
+		"@rbxts-js/symbol-luau": "1.0.0-ts.2"
 	}
 }

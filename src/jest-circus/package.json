@@ -1,6 +1,6 @@
 {
 	"name": "@rbxts-js/jest-circus",
-	"version": "3.21.0-ts.2",
+	"version": "3.21.0-ts.3",
 	"repository": {
 		"type": "git",
 		"url": "git+https://github.com/rbxts-js/jest-roblox.git"
@@ -16,7 +16,7 @@
 		"!**/__mocks__"
 	],
 	"dependencies": {
-		"@rbxts-js/chalk-lua": "0.3.2-ts.1",
+		"@rbxts-js/chalk-lua": "0.3.2-ts.2",
 		"@rbxts-js/expect": "workspace:^",
 		"@rbxts-js/jest-each": "workspace:^",
 		"@rbxts-js/jest-environment": "workspace:^",
@@ -27,12 +27,12 @@
 		"@rbxts-js/jest-test-result": "workspace:^",
 		"@rbxts-js/jest-types": "workspace:^",
 		"@rbxts-js/jest-util": "workspace:^",
-		"@rbxts-js/luau-polyfill": "1.2.5-ts.1",
-		"@rbxts-js/luau-regexp": "0.3.0-ts.1",
+		"@rbxts-js/luau-polyfill": "1.2.5-ts.2",
+		"@rbxts-js/luau-regexp": "0.3.0-ts.2",
 		"@rbxts-js/pretty-format": "workspace:^",
 		"@rbxts-js/roblox-lua-promise": "3.5.2-ts.1",
 		"@rbxts-js/roblox-shared": "workspace:^",
-		"@rbxts-js/symbol-luau": "1.0.0-ts.1",
+		"@rbxts-js/symbol-luau": "1.0.0-ts.2",
 		"@rbxts-js/throat": "workspace:^"
 	}
 }

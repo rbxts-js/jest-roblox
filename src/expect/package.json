@@ -1,6 +1,6 @@
 {
 	"name": "@rbxts-js/expect",
-	"version": "3.21.0-ts.2",
+	"version": "3.21.0-ts.3",
 	"repository": {
 		"type": "git",
 		"url": "git+https://github.com/rbxts-js/jest-roblox.git"
@@ -21,10 +21,10 @@
 		"@rbxts-js/jest-message-util": "workspace:^",
 		"@rbxts-js/jest-snapshot": "workspace:^",
 		"@rbxts-js/jest-util": "workspace:^",
-		"@rbxts-js/luau-polyfill": "1.2.5-ts.1",
-		"@rbxts-js/luau-regexp": "0.3.0-ts.1",
+		"@rbxts-js/luau-polyfill": "1.2.5-ts.2",
+		"@rbxts-js/luau-regexp": "0.3.0-ts.2",
 		"@rbxts-js/roblox-lua-promise": "3.5.2-ts.1",
 		"@rbxts-js/roblox-shared": "workspace:^",
-		"@rbxts-js/symbol-luau": "1.0.0-ts.1"
+		"@rbxts-js/symbol-luau": "1.0.0-ts.2"
 	}
 }

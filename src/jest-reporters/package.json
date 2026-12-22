@@ -1,6 +1,6 @@
 {
 	"name": "@rbxts-js/jest-reporters",
-	"version": "3.21.0-ts.2",
+	"version": "3.21.0-ts.3",
 	"repository": {
 		"type": "git",
 		"url": "git+https://github.com/rbxts-js/jest-roblox.git"
@@ -16,15 +16,15 @@
 		"!**/__mocks__"
 	],
 	"dependencies": {
-		"@rbxts-js/chalk-lua": "0.3.2-ts.1",
+		"@rbxts-js/chalk-lua": "0.3.2-ts.2",
 		"@rbxts-js/jest-console": "workspace:^",
 		"@rbxts-js/jest-message-util": "workspace:^",
 		"@rbxts-js/jest-mock": "workspace:^",
 		"@rbxts-js/jest-test-result": "workspace:^",
 		"@rbxts-js/jest-types": "workspace:^",
 		"@rbxts-js/jest-util": "workspace:^",
-		"@rbxts-js/luau-polyfill": "1.2.5-ts.1",
-		"@rbxts-js/luau-regexp": "0.3.0-ts.1",
+		"@rbxts-js/luau-polyfill": "1.2.5-ts.2",
+		"@rbxts-js/luau-regexp": "0.3.0-ts.2",
 		"@rbxts-js/path": "workspace:^",
 		"@rbxts-js/roblox-shared": "workspace:^",
 		"@rbxts-js/test-utils": "workspace:^"

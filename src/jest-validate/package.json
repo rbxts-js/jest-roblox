@@ -1,6 +1,6 @@
 {
 	"name": "@rbxts-js/jest-validate",
-	"version": "3.21.0-ts.2",
+	"version": "3.21.0-ts.3",
 	"repository": {
 		"type": "git",
 		"url": "git+https://github.com/rbxts-js/jest-roblox.git"
@@ -16,7 +16,7 @@
 		"!**/__mocks__"
 	],
 	"dependencies": {
-		"@rbxts-js/chalk-lua": "0.3.2-ts.1",
+		"@rbxts-js/chalk-lua": "0.3.2-ts.2",
 		"@rbxts-js/jest-types": "workspace:^"
 	}
 }
